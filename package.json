@@ -1,0 +1,23 @@
+{
+  "name": "level-0-backrooms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "LEVEL 0 — a first-person liminal-horror game set in the endless yellow Backrooms.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.1",
+    "vitest": "^5.0.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
